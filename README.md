@@ -78,7 +78,7 @@ Private instances have no public IP and no internet route. The only way in is th
 | VPC | ![VPC](screenshots/01-vpc.png) |
 | Subnets | ![Subnets](screenshots/02-subnets.png) |
 | Resource map | ![Resource Map](screenshots/03-resource-map.png) |
-| Security groups | ![Security Groups](screenshots/04-security-groups.png) |
+| Security groups | ![Security Groups](screenshots/04-sg.png) |
 | Route tables | ![Route Tables](screenshots/05-route-tables.png) |
 
 ## Services Used
